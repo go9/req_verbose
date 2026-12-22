@@ -2,6 +2,8 @@
 
 A [Req](https://github.com/wojtekmach/req) plugin that logs the HTTP exchange, like `curl -v`.
 
+[Hex package](https://hex.pm/packages/req_verbose) | [Documentation](https://hexdocs.pm/req_verbose)
+
 ```elixir
 req = Req.new() |> ReqVerbose.attach()
 Req.post!(req, url: "https://httpbingo.org/post", json: %{hello: "world"}, verbose: true)
